@@ -24,7 +24,7 @@ export default function BiostimulantInfo() {
               <p className="text-sm sm:text-base md:text-lg text-gray-700">
                 <span className="font-semibold block sm:inline">जैवउत्तेजक का शीर्षक: IQASAN-G</span>{" "}
                 <span className="block sm:inline">
-                  (7) ह्यूमिक एसिड 1.5% (ग्रेन्यूल्स)
+                  ह्यूमिक एसिड 1.5% (ग्रेन्यूल्स)
                 </span>
               </p>
             </div>
@@ -85,7 +85,7 @@ export default function BiostimulantInfo() {
             <div>
               <p className="text-sm sm:text-base md:text-lg text-gray-700">
                 <span className="font-semibold block sm:inline">Title of Biostimulant: IQASAN-G</span>{" "}
-                <span className="block sm:inline">(7) Humic Acid 1.5% (Granules)</span>
+                <span className="block sm:inline">Humic Acid 1.5% (Granules)</span>
               </p>
             </div>
 
